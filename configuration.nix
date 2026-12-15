@@ -178,6 +178,7 @@
 
   environment.sessionVariables = {
     DOTNET_ROOT = "${pkgs.dotnet-sdk_10}/share/dotnet";
+    RUST_SRC_PATH = "${pkgs.rustPlatform.rustLibSrc}";
   };
 
   # Allow unfree packages
@@ -225,6 +226,11 @@
     gcc
     dotnet-sdk_10
     (python3.withPackages (python-pkgs: with python-pkgs; [
+      torch
+      pip
+      # openai-whisper
+      # srt
+      # vosk
       # pandas
       # requests
     ]))
@@ -245,7 +251,17 @@
     dig
     qbittorrent
     vial
-    davinci-resolve
+    yt-dlp
+    youtube-tui
+    ffmpeg
+    mpv
+    rustc
+    cargo
+    rustfmt
+    rust-analyzer
+    rustPlatform.rustcSrc
+    clippy
+    motrix
     #lastPackage
   ];
 

@@ -75,6 +75,7 @@ in
     shellAliases = {
       rebuild = "sudo nixos-rebuild switch";
       ni = "sudo -E nvim /etc/nixos/configuration.nix";
+      teas = "sudo nixos-rebuild test";
     };
     ohMyZsh = {
       enable = true;
